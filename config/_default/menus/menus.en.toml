@@ -8,6 +8,11 @@
   pageRef = "/tags"
   weight = 20
 
+[[main]]
+  name = "Posts"
+  pageRef = "/posts"
+  weight = 30
+
 [[social]]
   name = "LinkedIn"
   pre = "fab linkedin"
